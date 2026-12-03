@@ -26,10 +26,14 @@ Plantilla para cada semana:
 - Agregué `psql` a la terminal de Windows.
 - Conecté Git con GitHub usando GitHub CLI (`gh auth login`).
 - Actualicé mi perfil de GitHub y creé este repositorio.
+- Creé la base `practica` y la tabla `prueba` en PostgreSQL desde DBeaver.
+- Me conecté a PostgreSQL desde Python con `psycopg`, en un entorno virtual y con las credenciales en un archivo `.env` que no se sube a GitHub.
 
 **Lo que más me costó y cómo lo resolví:**
--
+- No recordaba la contraseña de PostgreSQL: la restablecí cambiando temporalmente `pg_hba.conf` a `trust`, usando `\password` y restaurando la configuración original.
+- La base nueva no aparecía en DBeaver: había que activar *Show all databases* en la pestaña Main de la conexión.
 
 **Lo que sigue:**
 - Practicar ramas y pull requests con Learn Git Branching.
-- Probar la conexión a PostgreSQL desde DBeaver y desde Python.
+- Correr PostgreSQL en un contenedor de Docker.
+- Completar el perfil de LinkedIn y hacer la primera publicación.
