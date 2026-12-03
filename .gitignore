@@ -1,0 +1,27 @@
+# Entornos de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales (nunca se suben)
+.env
+*.env
+secrets.*
+
+# Datos: los datasets se descargan desde su fuente, no se suben al repo
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# Power BI: archivos temporales
+*.pbix.bak
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
