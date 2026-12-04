@@ -3,7 +3,8 @@ Prueba de conexión a PostgreSQL desde Python.
 Abre una conexión con la base de datos `practica`, muestra la versión
 del servidor y lista el contenido de la tabla `prueba`.
 """
-import os 
+import os
+
 import psycopg
 from dotenv import load_dotenv
 
@@ -23,7 +24,7 @@ with psycopg.connect(
     # El cursor es el objeto que envía las consultas y recibe los resultados.
     with conexion.cursor() as cursor:
         cursor.execute("SELECT version();")
-        version = cursor.fetchone() # fetchone devuelve una tupla de una fila
+        version = cursor.fetchone()  # fetchone devuelve una tupla de una fila
         print("Conectado a:", version[0])
 
         # Sin ORDER BY, PostgreSQL no garantiza el orden de las filas.
