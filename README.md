@@ -10,8 +10,8 @@ La ruta está basada en el análisis de ofertas reales de empleo en Colombia y o
 
 | Fase | Enfoque | Temas principales | Estado |
 | --- | --- | --- | --- |
-| 0 | Preparación | Git, GitHub, entorno de trabajo, PostgreSQL | 🟡 En curso |
-| 1 | Analista de Datos / BI | SQL avanzado, Python y pandas, modelado dimensional, Power BI | ⚪ Pendiente |
+| 0 | Preparación | Git, GitHub, entorno de trabajo, PostgreSQL | ✅ Completada |
+| 1 | Analista de Datos / BI | SQL avanzado, Python y pandas, modelado dimensional, Power BI | 🟡 En curso |
 | 2 | Analytics Engineer | dbt, calidad de datos, Airflow, buenas prácticas | ⚪ Pendiente |
 | 3 | Data Engineer | Docker, AWS, Spark, warehouse/lakehouse, CI/CD | ⚪ Pendiente |
 | 4 | Para destacar | Streaming, Terraform, IA aplicada a datos | ⚪ Pendiente |

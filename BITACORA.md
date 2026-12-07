@@ -47,5 +47,18 @@ Plantilla para cada semana:
 - En el `docker run` usé `-p` en lugar de `-e` para `POSTGRES_DB`: `-e` es para variables de entorno y `-p` solo para puertos.
 - La descarga de la imagen falló por DNS (`no such host`); se resolvió reintentando con `docker pull`.
 
+### Días 3 y 4 · 5 y 6 de diciembre
+**Lo que aprendí:**
+- Creé el README de perfil de GitHub (repositorio especial `NicolasOyu/NicolasOyu`), clonándolo con `gh repo create --clone`.
+- La diferencia entre crear un repo local y subirlo (`git init` + `--source . --push`) o crearlo en GitHub y clonarlo (`--clone`), y por qué un repo debe nacer en un solo lugar (`unrelated histories`).
+- Qué es el *upstream* de una rama y por qué `git push -u origin main` es necesario la primera vez.
+- Completé el perfil de LinkedIn: titular, Acerca de, educación, experiencia, certificaciones (AWS, SAS y Scrum Master), aptitudes y enlace a GitHub.
+
+**Lo que más me costó y cómo lo resolví:**
+- El primer `git push` del repo de perfil falló con `no upstream branch`: se resolvió con `git push -u origin main`.
+
+## ✅ Fase 0 completada · 6 de diciembre de 2026
+Entorno listo (Git, GitHub, PostgreSQL, DBeaver, Docker y Python), primer pull request fusionado, perfil de GitHub y LinkedIn completos. Queda pendiente la primera publicación en LinkedIn, a la espera de más conexiones.
+
 **Lo que sigue:**
-- Completar el perfil de LinkedIn y hacer la primera publicación.
+- Fase 1 · Analista de Datos / BI: empezar con el bloque 1.1, SQL de la base a avanzado.

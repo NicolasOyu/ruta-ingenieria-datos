@@ -9,4 +9,8 @@
 - [x] Conexión a PostgreSQL desde DBeaver y desde Python
 - [x] Práctica de ramas y pull requests
 - [x] PostgreSQL en un contenedor de Docker
-- [ ] Perfil de LinkedIn completo y primera publicación
+- [x] Perfil de GitHub con README de perfil
+- [x] Perfil de LinkedIn completo
+- [ ] Primera publicación en LinkedIn (a la espera de más conexiones)
+
+**Estado:** ✅ completada el 6 de diciembre de 2026.
