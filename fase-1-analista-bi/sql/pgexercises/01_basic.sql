@@ -22,7 +22,8 @@ SELECT * FROM cd.facilities WHERE membercost > 0;
 -- 4. How can you produce a list of facilities that charge a fee to members, and that fee is less than 1/50th of the monthly maintenance cost? Return the facid, facility name, member cost, and monthly maintenance of the facilities in question.
 -- Pide: facid, nombre, costo para socios y mantenimiento mensual de las instalaciones que cobran a los socios y cuya tarifa es menor a 1/50 del mantenimiento mensual.
 -- Idea: dos condiciones unidas con AND: membercost > 0 y membercost menor a monthlymaintenance / 50.0. Se divide entre 50.0 para forzar una división decimal.
-SELECT facid, name, membercost, monthlymaintenance FROM cd.facilities WHERE membercost > 0 AND (membercost < monthlymaintenance/50.0); 
+SELECT facid, name, membercost, monthlymaintenance FROM cd.facilities 
+        WHERE membercost > 0 AND (membercost < monthlymaintenance/50.0); 
 
 -- 5. How can you produce a list of all facilities with the word 'Tennis' in their name?
 -- Pide: los datos de las instalaciones cuyo nombre contiene la palabra 'Tennis'.
@@ -37,7 +38,10 @@ SELECT * FROM cd.facilities WHERE facid IN (1,5);
 -- 7. How can you produce a list of facilities, with each labelled as 'cheap' or 'expensive' depending on if their monthly maintenance cost is more than $100? Return the name and monthly maintenance of the facilities in question.
 -- Pide: el nombre de cada instalación y una columna que la clasifique como 'expensive' si su mantenimiento mensual es mayor a 100, o 'cheap' en caso contrario.
 -- Idea: CASE WHEN crea una columna calculada fila por fila; se usa > (no >=) porque el enunciado dice "more than". END AS cost le pone nombre a la nueva columna.
-SELECT name, CASE WHEN monthlymaintenance > 100 THEN 'Expensive' ELSE 'Cheap' END AS cost FROM cd.facilities; 
+SELECT name, 
+        CASE WHEN monthlymaintenance > 100 THEN 'expensive' 
+            ELSE 'cheap' END AS cost 
+FROM cd.facilities; 
 
 -- 8. How can you produce a list of members who joined after the start of September 2012? Return the memid, surname, firstname, and joindate of the members in question.
 -- Pide: memid, apellido, nombre y fecha de ingreso de los socios que se unieron desde el inicio de septiembre de 2012.
@@ -63,4 +67,5 @@ SELECT max(joindate) AS latest FROM cd.members;
 -- Pide: nombre, apellido y fecha de ingreso del socio (o socios) que se unió más recientemente.
 -- Idea: una subconsulta calcula primero la fecha máxima, y WHERE trae las filas que tienen esa fecha. MAX sola no sirve porque devuelve un solo valor, no la fila completa.
 
-SELECT firstname, surname, joindate FROM cd.members WHERE joindate = (SELECT max(joindate) FROM cd.members);  
+SELECT firstname, surname, joindate FROM cd.members 
+        WHERE joindate = (SELECT max(joindate) FROM cd.members);  
