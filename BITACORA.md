@@ -60,5 +60,26 @@ Plantilla para cada semana:
 ## ✅ Fase 0 completada · 6 de diciembre de 2026
 Entorno listo (Git, GitHub, PostgreSQL, DBeaver, Docker y Python), primer pull request fusionado, perfil de GitHub y LinkedIn completos. Queda pendiente la primera publicación en LinkedIn, a la espera de más conexiones.
 
+---
+
+## Semana 2 · 7 – 13 de diciembre de 2026
+**Fase / bloque:** Fase 1 · Bloque 1.1, SQL de la base a avanzado
+**Horas dedicadas:**
+
+### Días 1 a 3 · 7 a 10 de diciembre
+**Lo que aprendí:**
+- Repasé `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`/`OFFSET`, `DISTINCT`, `LIKE` e `IN` con las lecciones 1 a 5 de SQLBolt.
+- Cargué la base de PostgreSQL Exercises (club deportivo, esquema `cd`) en mi PostgreSQL de Docker con `Invoke-WebRequest`, `docker cp` y `psql -f`.
+- Qué es un esquema, la jerarquía servidor → base de datos → esquema → tabla, y el `search_path`.
+- Resolví los 12 ejercicios de la sección Basic: `CASE`, `UNION`, funciones de agregación (`MAX`) y subconsultas.
+- Pasé por una revisión de código real en el PR #2: corregí en la misma rama, con varios commits, hasta que se aprobó.
+
+**Lo que más me costó y cómo lo resolví:**
+- Los bordes de las condiciones: "more than" es `>` y no `>=`; con fechas tipo `timestamp`, "desde el 1 de septiembre" es `>= '2012-09-01'`.
+- Los textos entre comillas distinguen mayúsculas: `'Cheap'` no es igual a `'cheap'`. Hay que respetar los valores exactos que pide el requerimiento.
+- Los comentarios deben describir lo que el código realmente hace, y los mensajes de commit lo que el commit realmente cambia.
+- `mkdir` crea carpetas, no archivos: para crear un archivo se usa `New-Item`.
+
 **Lo que sigue:**
-- Fase 1 · Analista de Datos / BI: empezar con el bloque 1.1, SQL de la base a avanzado.
+- PostgreSQL Exercises: secciones Joins and Subqueries y Modifying data.
+- SQLBolt: lecciones de JOINs (6 a 8).
