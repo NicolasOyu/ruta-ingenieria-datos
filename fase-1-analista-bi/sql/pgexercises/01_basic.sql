@@ -37,7 +37,7 @@ SELECT * FROM cd.facilities WHERE facid IN (1,5);
 -- 7. How can you produce a list of facilities, with each labelled as 'cheap' or 'expensive' depending on if their monthly maintenance cost is more than $100? Return the name and monthly maintenance of the facilities in question.
 -- Pide: el nombre de cada instalación y una columna que la clasifique como 'expensive' si su mantenimiento mensual es mayor a 100, o 'cheap' en caso contrario.
 -- Idea: CASE WHEN crea una columna calculada fila por fila; se usa > (no >=) porque el enunciado dice "more than". END AS cost le pone nombre a la nueva columna.
-SELECT name, CASE WHEN monthlymaintenance > 100 THEN 'Alto' ELSE 'Bajo' END AS cost FROM cd.facilities; 
+SELECT name, CASE WHEN monthlymaintenance > 100 THEN 'Expensive' ELSE 'Cheap' END AS cost FROM cd.facilities; 
 
 -- 8. How can you produce a list of members who joined after the start of September 2012? Return the memid, surname, firstname, and joindate of the members in question.
 -- Pide: memid, apellido, nombre y fecha de ingreso de los socios que se unieron desde el inicio de septiembre de 2012.
