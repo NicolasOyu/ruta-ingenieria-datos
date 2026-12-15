@@ -9,6 +9,6 @@ Base de datos de un club deportivo (esquema `cd`: `members`, `facilities` y `boo
 | Sección | Archivo | Ejercicios | Temas | Estado |
 | --- | --- | --- | --- | --- |
 | Basic | [01_basic.sql](pgexercises/01_basic.sql) | 12 | `SELECT`, `WHERE`, `LIKE`, `IN`, `CASE`, `DISTINCT`, `UNION`, `MAX`, subconsultas | ✅ |
-| Joins and Subqueries | — | — | `JOIN`, subconsultas | ⚪ Pendiente |
+| Joins and Subqueries | [02_joins.sql](pgexercises/02_joins.sql) | 8 | `INNER`/`LEFT JOIN`, self join, `CONCAT`, `CASE`, subconsultas en `SELECT` y `FROM` | ✅ (6 y 7 con apoyo de la solución) |
 | Modifying data | — | — | `INSERT`, `UPDATE`, `DELETE` | ⚪ Pendiente |
 | Aggregation | — | — | `GROUP BY`, `HAVING`, window functions | ⚪ Pendiente |
