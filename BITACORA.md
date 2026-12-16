@@ -83,3 +83,31 @@ Entorno listo (Git, GitHub, PostgreSQL, DBeaver, Docker y Python), primer pull r
 **Lo que sigue:**
 - PostgreSQL Exercises: secciones Joins and Subqueries y Modifying data.
 - SQLBolt: lecciones de JOINs (6 a 8).
+
+### Días 4 a 6 · 11 a 13 de diciembre
+**Lo que aprendí:**
+- Terminé las lecciones de JOINs de SQLBolt (6 a 8): `INNER`, `LEFT`, `RIGHT` y `FULL JOIN`, y cómo aparecen los `NULL` cuando una fila no tiene pareja.
+- Empecé la sección Joins and Subqueries de PostgreSQL Exercises: JOIN de dos y tres tablas, self join (unir `cd.members` consigo misma) y `CONCAT` para juntar nombre y apellido en una columna.
+
+**Lo que más me costó y cómo lo resolví:**
+- Mis errores fueron de lectura del enunciado, no de sintaxis: qué columnas pide, qué tabla debe quedar completa y qué filtro aplicar. Antes de escribir, respondo esas preguntas.
+- La condición de nulo es `IS NULL` / `IS NOT NULL`; un `LEFT JOIN` filtrado con `IS NOT NULL` en la tabla de la derecha equivale a un `INNER JOIN`.
+- El orden de los lados en `ON` no cambia nada. Los repetidos vienen de relaciones uno a muchos (un miembro con varias reservas), no de un producto cartesiano; `DISTINCT` los limpia cuando sé por qué aparecen.
+
+## Semana 3 · 14 – 20 de diciembre de 2026
+**Fase / bloque:** Fase 1 · Bloque 1.1, SQL de la base a avanzado
+**Horas dedicadas:**
+
+### Días 1 y 2 · 14 y 15 de diciembre
+**Lo que aprendí:**
+- Cerré la sección Joins and Subqueries (8 ejercicios) y la integré con el PR #3.
+- Subconsultas en tres lugares: en el `WHERE` (un valor o una lista con `IN` / `NOT IN`), en el `SELECT` (un valor por fila) y en el `FROM` (tabla derivada con alias obligatorio).
+- Subconsulta correlacionada: usa una columna de la consulta de afuera y se ejecuta una vez por cada fila.
+
+**Lo que más me costó y cómo lo resolví:**
+- Los ejercicios 6 a 8 de Joins, que mezclan `CASE` con subconsultas. En el 6 y el 7 tuve que ver la solución, así que hice una sesión de refuerzo: 8 ejercicios extra de subconsultas sobre el esquema `cd` y volví a resolver el 6, el 7 y el 8 desde cero, sin mirar.
+- Para revisar una subconsulta, la ejecuto primero sola y compruebo que devuelve lo que espero.
+
+**Lo que sigue:**
+- PostgreSQL Exercises: sección Modifying data (`INSERT`, `UPDATE`, `DELETE`).
+- Después, la sección Aggregation.
