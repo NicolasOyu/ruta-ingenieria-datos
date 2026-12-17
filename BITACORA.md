@@ -113,16 +113,15 @@ Entorno listo (Git, GitHub, PostgreSQL, DBeaver, Docker y Python), primer pull r
 
 ### Día 3 · 16 de diciembre
 **Lo que aprendí:**
-- Hice una copia de seguridad de la base `exercises` con `CREATE DATABASE exercises_backup TEMPLATE exercises;` y otra base solo para experimentar (`exercises_pruebas`).
-- Transacciones: `BEGIN` abre un bloque de cambios, `COMMIT` lo guarda y `ROLLBACK` lo deshace. En DBeaver, el modo *Manual Commit* hace lo mismo con botones.
+- Resolví y comprobé los ejercicios directamente en pgexercises.com, sin tocar mi base local.
+- Transacciones (teoría): `BEGIN` abre un bloque de cambios, `COMMIT` lo guarda y `ROLLBACK` lo deshace. Cómo copiar una base con `CREATE DATABASE ... TEMPLATE` para tener respaldo.
 - Resolví los 9 ejercicios de Modifying data (PR #4): `INSERT` con `VALUES` y con `SELECT`, `UPDATE` con subconsultas en el `SET` y `DELETE` con `NOT IN`.
 
 **Lo que más me costó y cómo lo resolví:**
 - El ejercicio 3: generar el `facid` como `max(facid) + 1`. Se resuelve con `INSERT ... SELECT` en lugar de `VALUES`.
 - Antes de un `UPDATE` o `DELETE`, ejecuto un `SELECT` con el mismo `WHERE` para ver qué filas voy a tocar. Un `UPDATE` o `DELETE` sin `WHERE` afecta a toda la tabla.
-- `CREATE DATABASE` y `DROP DATABASE` no funcionan dentro de una transacción y no se deshacen con `ROLLBACK`: para eso está la copia de seguridad.
 - `NOT IN` con una subconsulta que devuelva `NULL` no devuelve filas; `NOT EXISTS` evita esa trampa.
 
 **Lo que sigue:**
-- Revisar la configuración de DBeaver y que `exercises` tenga sus datos completos.
+- Practicar en DBeaver: crear la copia de seguridad, usar *Manual Commit* y repetir los ejercicios de modificación con transacciones.
 - PostgreSQL Exercises: sección Aggregation (`COUNT`, `SUM`, `GROUP BY`, `HAVING`).
