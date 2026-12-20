@@ -125,3 +125,20 @@ Entorno listo (Git, GitHub, PostgreSQL, DBeaver, Docker y Python), primer pull r
 **Lo que sigue:**
 - Practicar en DBeaver: crear la copia de seguridad, usar *Manual Commit* y repetir los ejercicios de modificación con transacciones.
 - PostgreSQL Exercises: sección Aggregation (`COUNT`, `SUM`, `GROUP BY`, `HAVING`).
+
+### Días 4 y 5 · 17 y 20 de diciembre
+**Lo que aprendí:**
+- DBeaver: creé `exercises_backup` (respaldo que no se toca) y `exercises_pruebas` (para experimentar) con `CREATE DATABASE ... TEMPLATE`, y activé "Mostrar todas las bases de datos" en la conexión.
+- Probé el modo *Manual Commit*: un `INSERT` y dos `DELETE` deshechos con Rollback. Vi en vivo que, si borro todas las reservas primero, `NOT IN` con una lista vacía borra a todos los miembros.
+- Decidí empezar el proyecto de Olist al terminar SQL e ir avanzándolo con cada bloque de la fase 1.
+- Resolví los 22 ejercicios de Aggregation (PR #5): `COUNT`, `SUM`, `MIN`, `GROUP BY`, `HAVING`, `ROLLUP`, funciones de ventana (`COUNT(*) OVER`, `ROW_NUMBER`, `RANK`, `NTILE`) y `generate_series`. Escribí una guía de herramientas (`04_aggregation_guia.md`) para consultarla después.
+
+**Lo que más me costó y cómo lo resolví:**
+- Las funciones de ventana. La clave es el orden en que PostgreSQL ejecuta una consulta: `FROM` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` (agregaciones y luego ventanas) → `ORDER BY` → `LIMIT`. Por eso un `RANK()` no se filtra en el `WHERE`: va en una subconsulta.
+- El `ORDER BY` de una ventana va dentro del `OVER`; el `ORDER BY` final solo ordena el resultado.
+- `LIMIT` ignora los empates: para "el top 3 con empates" se usa `RANK()` y `WHERE rank <= 3`.
+- Claude corrigió los ejercicios 6, 10, 12, 16, 17 y 19, y en el 20, el 21 y el 22 me apoyé en la solución de la página. Son los primeros que repaso con la guía.
+
+**Lo que sigue:**
+- DataLemur: problemas de SQL tipo entrevista (CTEs y window functions).
+- Al terminar SQL: crear el repositorio `olist-entregas-analisis` y cargar las tablas en PostgreSQL.
